@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+env/
+.env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Resultados generados por el programa
+resultados_opencv/
+metadatos_dicom.csv
+
+# Archivos DICOM de prueba (pueden ser grandes)
+datos_dicom/
+*.dcm
+
+# IDEs
+.vscode/
+.idea/
+*.swp
